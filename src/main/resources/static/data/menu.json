@@ -3,15 +3,15 @@
     { "id": "antojitos", "nombre": "Antojitos", "icono": "🥟" },
     { "id": "panzerottis", "nombre": "Panzerottis", "icono": "🥙" },
     { "id": "pizzas", "nombre": "Pizzas", "icono": "🍕" },
+    { "id": "alhorno", "nombre": "Al horno", "icono": "🧀" },
     { "id": "bebidas", "nombre": "Bebidas", "icono": "🥤" }
   ],
   "categorias": [
     { "id": "deditos", "grupo": "antojitos", "nombre": "Deditos", "etiqueta": "Dedito", "nota": "Dedito de 13 cm" },
     { "id": "trigo", "grupo": "antojitos", "nombre": "Empanadas de trigo", "etiqueta": "Empanada de trigo" },
-    { "id": "yuca", "grupo": "antojitos", "nombre": "Empanadas de yuca", "etiqueta": "Empanada de yuca" },
-    { "id": "maiz", "grupo": "antojitos", "nombre": "Empanadas de maíz", "etiqueta": "Empanada de maíz" },
     { "id": "panzerottis", "grupo": "panzerottis", "nombre": "Panzerottis", "etiqueta": "Panzerotti" },
-    { "id": "papas", "grupo": "antojitos", "nombre": "Papas rellenas", "etiqueta": "Papa rellena" },
+    { "id": "lasanas", "grupo": "alhorno", "nombre": "Lasañas", "etiqueta": "Lasaña" },
+    { "id": "strombolis", "grupo": "alhorno", "nombre": "Strombolís", "etiqueta": "Strombolí" },
     { "id": "clasicas", "grupo": "pizzas", "nombre": "Clásicas", "etiqueta": "Pizza clásica", "nota": "Personal: para 2 personas · Mediana: familiar" },
     { "id": "pollo", "grupo": "pizzas", "nombre": "Pollo", "etiqueta": "Pizza de pollo" },
     { "id": "carnes", "grupo": "pizzas", "nombre": "Carnes", "etiqueta": "Pizza de carnes" },
@@ -31,18 +31,13 @@
     { "id": 14, "categoria": "trigo", "nombre": "Mediterránea", "descripcion": "Masa de trigo con relleno preparado al estilo artesanal de Crostello.", "precio": 4000 },
     { "id": 15, "categoria": "trigo", "nombre": "Bondiola", "descripcion": "Masa de trigo con relleno preparado al estilo artesanal de Crostello.", "precio": 4000 },
 
-    { "id": 20, "categoria": "yuca", "nombre": "Mixta", "descripcion": "Masa de yuca con relleno preparado para disfrutar su textura característica.", "precio": 4000 },
-    { "id": 21, "categoria": "yuca", "nombre": "Pollo y queso", "descripcion": "Masa de yuca con relleno preparado para disfrutar su textura característica.", "precio": 4000 },
 
-    { "id": 30, "categoria": "maiz", "nombre": "Mixta", "descripcion": "Masa de maíz con relleno de sabor tradicional y artesanal.", "precio": 4000 },
-    { "id": 31, "categoria": "maiz", "nombre": "Chorizo español y queso", "descripcion": "Masa de maíz con relleno de sabor tradicional y artesanal.", "precio": 4000 },
 
     { "id": 40, "categoria": "panzerottis", "nombre": "Pollo y queso", "descripcion": "Una combinación clásica de pollo y queso en masa dorada.", "precio": 16000 },
     { "id": 41, "categoria": "panzerottis", "nombre": "Hawaiano", "descripcion": "Jamón, piña y queso: un equilibrio entre notas dulces y saladas.", "precio": 16500 },
     { "id": 42, "categoria": "panzerottis", "nombre": "Pollo, miel mostaza y chorizo español", "descripcion": "Pollo, salsa de miel mostaza y chorizo español en una combinación de sabores intensos.", "precio": 18500 },
     { "id": 43, "categoria": "panzerottis", "nombre": "Pollo y champiñones", "descripcion": "Pollo y champiñones en una preparación de sabor suave y reconfortante.", "precio": 18000 },
 
-    { "id": 50, "categoria": "papas", "nombre": "Mixta", "descripcion": "Una preparación de inspiración casera, con exterior dorado y relleno mixto.", "precio": 4000 },
 
     { "id": 100, "categoria": "clasicas", "nombre": "Pollo y champiñones", "descripcion": "Pechuga de pollo horneada y champiñones frescos sobre nuestra base napolitana.", "opciones": [{ "nombre": "Personal", "precio": 32900 }, { "nombre": "Mediana", "precio": 48900 }] },
     { "id": 101, "categoria": "clasicas", "nombre": "Hawaiana", "descripcion": "Jamón, piña y queso fundido: el equilibrio perfecto entre sabores dulces y salados.", "opciones": [{ "nombre": "Personal", "precio": 27900 }, { "nombre": "Mediana", "precio": 40900 }] },
@@ -59,7 +54,6 @@
     { "id": 121, "categoria": "carnes", "nombre": "Bacon pepperoni", "descripcion": "La combinación de pepperoni y tocineta crujiente, acompañada de queso fundido.", "opciones": [{ "nombre": "Personal", "precio": 32900 }, { "nombre": "Mediana", "precio": 48900 }] },
     { "id": 122, "categoria": "carnes", "nombre": "Mexicana", "descripcion": "Carne molida especiada, frijol caraota, chorizo y jalapeños, con nachos crujientes y un toque final de guacamole.", "opciones": [{ "nombre": "Personal", "precio": 32900 }, { "nombre": "Mediana", "precio": 48900 }] },
     { "id": 123, "categoria": "carnes", "nombre": "Española", "descripcion": "Pepperoni, chorizo español y finas lonjas de jamón serrano.", "opciones": [{ "nombre": "Personal", "precio": 37900 }, { "nombre": "Mediana", "precio": 53900 }] },
-    { "id": 124, "categoria": "carnes", "nombre": "Stroganoff", "descripcion": "Carne de res desmechada o en trozos, champiñones en salsa y rúgula fresca.", "opciones": [{ "nombre": "Personal", "precio": 37900 }, { "nombre": "Mediana", "precio": 53900 }] },
 
     { "id": 130, "categoria": "vegetarianas", "nombre": "Vegetariana", "descripcion": "Aceitunas, pimentón, cebolla morada, champiñones y queso fundido.", "opciones": [{ "nombre": "Personal", "precio": 27900 }, { "nombre": "Mediana", "precio": 40000 }] },
     { "id": 131, "categoria": "vegetarianas", "nombre": "Cuatro quesos", "descripcion": "Queso de la casa, queso azul, queso brie y parmesano en una combinación de matices y texturas.", "opciones": [{ "nombre": "Personal", "precio": 37900 }, { "nombre": "Mediana", "precio": 53900 }] },
@@ -75,11 +69,19 @@
     { "id": 207, "categoria": "cervezas", "nombre": "Budweiser", "descripcion": "", "precio": 4000 },
 
     { "id": 210, "categoria": "gaseosas", "nombre": "Agua con y sin gas", "descripcion": "", "precio": 1500 },
-    { "id": 211, "categoria": "gaseosas", "nombre": "Agua grande", "descripcion": "", "precio": 2000 },
     { "id": 212, "categoria": "gaseosas", "nombre": "Pony Malta", "descripcion": "", "precio": 3000 },
     { "id": 213, "categoria": "gaseosas", "nombre": "Gatorade", "descripcion": "", "precio": 4500 },
     { "id": 214, "categoria": "gaseosas", "nombre": "Coca-Cola 400 ml", "descripcion": "", "precio": 4000 },
     { "id": 215, "categoria": "gaseosas", "nombre": "Coca-Cola 1,5 L", "descripcion": "", "precio": 7000 },
-    { "id": 216, "categoria": "gaseosas", "nombre": "Coca-Cola 3 L", "descripcion": "", "precio": 12000 }
+    { "id": 216, "categoria": "gaseosas", "nombre": "Coca-Cola 3 L", "descripcion": "", "precio": 12000 },
+    { "id": 217, "categoria": "gaseosas", "nombre": "Avena 7 oz", "descripcion": "", "precio": 4000 },
+
+    { "id": 60, "categoria": "lasanas", "nombre": "Boloñesa", "descripcion": "", "precio": 22000 },
+    { "id": 61, "categoria": "lasanas", "nombre": "Pollo bechamel", "descripcion": "", "precio": 22000 },
+    { "id": 62, "categoria": "lasanas", "nombre": "Marinera", "descripcion": "", "precio": 22000 },
+
+    { "id": 70, "categoria": "strombolis", "nombre": "Jamón con queso", "descripcion": "", "precio": 15000 },
+    { "id": 71, "categoria": "strombolis", "nombre": "Espinaca con queso", "descripcion": "", "precio": 15000 },
+    { "id": 72, "categoria": "strombolis", "nombre": "Peperoni", "descripcion": "", "precio": 15000 }
   ]
 }
